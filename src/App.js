@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Plane, Hotel, Utensils } from "lucide-react"; // optional icons
+import { Plane, Utensils } from "lucide-react"; // optional icons
 
 function App() {
   const [formData, setFormData] = useState({
