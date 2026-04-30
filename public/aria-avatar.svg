@@ -1,0 +1,20 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="64" y1="56" x2="192" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="128" fill="#050818"/>
+  <circle cx="128" cy="128" r="108" fill="url(#bg)" fill-opacity="0.18"/>
+  <circle cx="128" cy="108" r="48" fill="url(#halo)"/>
+  <path d="M64 208C64 172.654 92.6538 144 128 144C163.346 144 192 172.654 192 208V216H64V208Z" fill="url(#halo)"/>
+  <circle cx="110" cy="104" r="6" fill="#4C1D95"/>
+  <circle cx="146" cy="104" r="6" fill="#4C1D95"/>
+  <path d="M108 126C114 134 123.333 138 128 138C132.667 138 142 134 148 126" stroke="#4C1D95" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="98" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="4"/>
+</svg>
